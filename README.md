@@ -37,6 +37,8 @@ Two options:
 
 Get a key instantly, no email or card: `POST https://api.myaitoken.io/v1/keys/auto-issue` with `{"machine_id": "..."}`. New keys carry a $5.00 trial credit that does not expire. Founding cohort: the first 100 new keys get $25.00 in credit instead of $5.00. Live slots issued and remaining are reported by `GET https://api.myaitoken.io/v1/pricing`.
 
+Run auto-issue once per machine and store the key: calling it again with the same `machine_id` rotates the key and revokes the previous secret.
+
 ## Tools (8)
 
 | Tool | What it does |
