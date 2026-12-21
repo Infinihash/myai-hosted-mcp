@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "myai": {
+      "url": "https://api.myaitoken.io/mcp",
+      "headers": { "Authorization": "Bearer <redacted>" }
+    }
+  }
+}
