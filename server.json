@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.infinihash/myai",
+  "title": "MyAI",
+  "description": "AI inference and transcription for agents, priced per completed job in USD: chat, embeddings, speech",
+  "version": "0.2.0",
+  "websiteUrl": "https://myaitoken.io",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.myaitoken.io/mcp"
+    }
+  ]
+}
